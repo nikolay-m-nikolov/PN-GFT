@@ -1,6 +1,6 @@
-# Лекции по Теория на калибровъчните полета от Петко Николов / Lectures on Gauge Field Theory by Petko Nikolov
+# Лекции по Теория на калибровъчните полета / Lectures on Gauge Field Theory
 
 - Български: `index.html`
 - English: `en/index.html`
 
-Версия от 29.12.2026, 07:24 (PN-GFT_261229072455).
+Версия от 29.12.2026, 08:05 (PN-GFT_261229080547).
